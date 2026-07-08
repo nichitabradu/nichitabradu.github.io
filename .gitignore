@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Editor / harness config
+.claude/
+
+# Scratch
+*.log
