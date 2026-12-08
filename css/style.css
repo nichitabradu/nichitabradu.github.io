@@ -547,6 +547,8 @@ h1 .h1-line:nth-child(5) { animation-delay: 0.45s; }
   font-weight: 700;
 }
 
+.case-sev.is-status { color: var(--amber); border-color: var(--amber); }
+
 .case h3 {
   font-family: var(--font-display);
   font-weight: 550;
