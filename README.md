@@ -1,7 +1,7 @@
-# Bradu Nichita — Cybersecurity Portfolio
+# Nichita Bradu — Cybersecurity Portfolio
 
 Personal portfolio landing page. Final-year cybersecurity student (Berlin) —
-offensive security & GRC.
+security engineering, GRC & operational resilience.
 
 Live: https://nichitabradu.github.io
 
